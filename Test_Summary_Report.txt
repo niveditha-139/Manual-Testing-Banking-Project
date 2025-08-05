@@ -1,0 +1,18 @@
+Test Summary Report
+
+Total Test Cases: 15
+Executed: 15
+Passed: 13
+Failed: 2
+Defects Found: 5
+
+Modules Covered:
+- Login
+- Registration
+- Account Summary
+- Fund Transfer
+- Transaction History
+- Loan Application
+
+Conclusion:
+Banking app is stable for core flows. Issues found in edge validations.

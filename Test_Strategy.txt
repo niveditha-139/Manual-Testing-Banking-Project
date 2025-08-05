@@ -1,0 +1,16 @@
+Test Strategy for Guru99 Banking Web Application
+
+Scope:
+Testing core banking features including login, registration, account summary, fund transfer, transaction history, and loan application.
+
+Types of Testing:
+- Functional Testing
+- UI Testing
+- Boundary Testing
+- Exploratory Testing
+
+Test Deliverables:
+- Test Cases
+- Bug Reports
+- RTM
+- Summary Report
